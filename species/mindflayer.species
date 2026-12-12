@@ -4,7 +4,7 @@
   "charCreationTooltip" : {
 	  "title" : "Mindflayer",
 	  "subTitle" : "O2",
-	  "description" : "They hang around shoggoths since they are kind of family."
+	  "description" : "They hang around Shoggoths since they are kind of family."
   },
 
   "statusEffects" : [ "srm_eldritchracial" ],
@@ -237,18 +237,63 @@
       { "item" : "srm_shoggothmechadresslegs" },
 	  
 // Anvil
+      { "item" : "srm_eldritchtier1head" },
+      { "item" : "srm_eldritchtier1chest" },
+      { "item" : "srm_eldritchtier1pants" },
+      { "item" : "srm_eldritchtier1pantsalt" },
+      { "item" : "srm_eldritchtier2head" },
+      { "item" : "srm_eldritchtier2chest" },
+      { "item" : "srm_eldritchtier2pants" },
+      { "item" : "srm_eldritchtier2pantsalt" },
+	  
       { "item" : "ironshortsword" },
       { "item" : "ironbroadsword" },
       { "item" : "tungstenaxe" },
       { "item" : "tungstenhammer" },
 	  
 // Anvil2
+      { "item" : "srm_eldritchtier3head" },
+      { "item" : "srm_eldritchtier3chest" },
+      { "item" : "srm_eldritchtier3pants" },
+      { "item" : "srm_eldritchtier3pantsalt" },
+      { "item" : "srm_eldritchtier4head" },
+      { "item" : "srm_eldritchtier4chest" },
+      { "item" : "srm_eldritchtier4pants" },
+      { "item" : "srm_eldritchtier4pantsalt" },
+
       { "item" : "titaniumdagger" },
       { "item" : "titaniumspear" },
       { "item" : "durasteelbroadsword" },
       { "item" : "durasteelshortsword" },
 	  
 // Anvil3
+      { "item" : "srm_eldritchtier5ahead" },
+      { "item" : "srm_eldritchtier5achest" },
+      { "item" : "srm_eldritchtier5apants" },
+      { "item" : "srm_eldritchtier5apantsalt" },
+      { "item" : "srm_eldritchtier6ahead" },
+      { "item" : "srm_eldritchtier6achest" },
+      { "item" : "srm_eldritchtier6apants" },
+      { "item" : "srm_eldritchtier6apantsalt" },
+
+      { "item" : "srm_eldritchtier5mhead" },
+      { "item" : "srm_eldritchtier5mchest" },
+      { "item" : "srm_eldritchtier5mpants" },
+      { "item" : "srm_eldritchtier5mpantsalt" },
+      { "item" : "srm_eldritchtier6mhead" },
+      { "item" : "srm_eldritchtier6mchest" },
+      { "item" : "srm_eldritchtier6mpants" },
+      { "item" : "srm_eldritchtier6mpantsalt" },
+
+      { "item" : "srm_eldritchtier5shead" },
+      { "item" : "srm_eldritchtier5schest" },
+      { "item" : "srm_eldritchtier5spants" },
+      { "item" : "srm_eldritchtier5spantsalt" },
+      { "item" : "srm_eldritchtier6shead" },
+      { "item" : "srm_eldritchtier6schest" },
+      { "item" : "srm_eldritchtier6spants" },
+      { "item" : "srm_eldritchtier6spantsalt" },
+
       { "item" : "aegisaltpistol" },
       { "item" : "aegisaltbow" },
       { "item" : "feroziumwand" },

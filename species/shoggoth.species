@@ -4,7 +4,7 @@
   "charCreationTooltip" : {
 	  "title" : "Shoggoth",
 	  "subTitle" : "O2",
-	  "description" : "Having broken from the shackles of their former abusive owners, they venture space aimlessly, hoping to find a better purpose, make it a worthy equal or a purer cause."
+	  "description" : "Having broken from the shackles of their former abusive owners, they venture space hoping to find a better purpose, be it a worthy equal or a purer cause."
   },
 
   "statusEffects" : [ "srm_eldritchracial" ],
@@ -47,43 +47,25 @@
 	  { "item" : "srm_coldlungs" },
 	  { "item" : "srm_heatlungs" },
 
-	  { "item" : "srm_shoggothtier1head" }, 
-	  { "item" : "srm_shoggothtier1chest" }, 
-	  { "item" : "srm_shoggothtier1legs" }, 
 	  { "item" : "srm_shoggothtier1flail" }, 
 	  { "item" : "srm_shoggothtier1magnorb" },
-	  
-	  { "item" : "srm_shoggothtier2head" }, 
-	  { "item" : "srm_shoggothtier2chest" }, 
-	  { "item" : "srm_shoggothtier2legs" }, 
+
 	  { "item" : "srm_shoggothtier2flail" }, 
 	  { "item" : "srm_shoggothtier2magnorb" },
-	  
-	  { "item" : "srm_shoggothtier3head" }, 
-	  { "item" : "srm_shoggothtier3chest" }, 
-	  { "item" : "srm_shoggothtier3legs" }, 
+
 	  { "item" : "srm_shoggothtier3flail" }, 
 	  { "item" : "srm_shoggothtier3magnorb" },
-	  
-	  { "item" : "srm_shoggothtier4head" }, 
-	  { "item" : "srm_shoggothtier4chest" }, 
-	  { "item" : "srm_shoggothtier4legs" }, 
+
 	  { "item" : "srm_shoggothtier4flail" }, 
 	  { "item" : "srm_shoggothtier4magnorb" },
-	  
-	  { "item" : "srm_shoggothtier5head" }, 
-	  { "item" : "srm_shoggothtier5chest" }, 
-	  { "item" : "srm_shoggothtier5legs" }, 
+
 	  { "item" : "srm_shoggothtier5aflail" }, 
 	  { "item" : "srm_shoggothtier5amagnorb" },
 	  { "item" : "srm_shoggothtier5bflail" }, 
 	  { "item" : "srm_shoggothtier5bmagnorb" },
 	  { "item" : "srm_shoggothtier5cflail" }, 
 	  { "item" : "srm_shoggothtier5cmagnorb" },
-	  
-	  { "item" : "srm_shoggothtier6head" }, 
-	  { "item" : "srm_shoggothtier6chest" }, 
-	  { "item" : "srm_shoggothtier6legs" }, 
+
 	  { "item" : "srm_shoggothtier6aflail" }, 
 	  { "item" : "srm_shoggothtier6amagnorb" },
 	  { "item" : "srm_shoggothtier6bflail" }, 
@@ -241,9 +223,11 @@
       { "item" : "srm_eldritchtier1head" },
       { "item" : "srm_eldritchtier1chest" },
       { "item" : "srm_eldritchtier1pants" },
+      { "item" : "srm_eldritchtier1pantsalt" },
       { "item" : "srm_eldritchtier2head" },
       { "item" : "srm_eldritchtier2chest" },
       { "item" : "srm_eldritchtier2pants" },
+      { "item" : "srm_eldritchtier2pantsalt" },
 	  
       { "item" : "ironshortsword" },
       { "item" : "ironbroadsword" },
@@ -254,6 +238,11 @@
       { "item" : "srm_eldritchtier3head" },
       { "item" : "srm_eldritchtier3chest" },
       { "item" : "srm_eldritchtier3pants" },
+      { "item" : "srm_eldritchtier3pantsalt" },
+      { "item" : "srm_eldritchtier4head" },
+      { "item" : "srm_eldritchtier4chest" },
+      { "item" : "srm_eldritchtier4pants" },
+      { "item" : "srm_eldritchtier4pantsalt" },
 
       { "item" : "titaniumdagger" },
       { "item" : "titaniumspear" },
@@ -261,6 +250,33 @@
       { "item" : "durasteelshortsword" },
 	  
 // Anvil3
+      { "item" : "srm_eldritchtier5ahead" },
+      { "item" : "srm_eldritchtier5achest" },
+      { "item" : "srm_eldritchtier5apants" },
+      { "item" : "srm_eldritchtier5apantsalt" },
+      { "item" : "srm_eldritchtier6ahead" },
+      { "item" : "srm_eldritchtier6achest" },
+      { "item" : "srm_eldritchtier6apants" },
+      { "item" : "srm_eldritchtier6apantsalt" },
+
+      { "item" : "srm_eldritchtier5mhead" },
+      { "item" : "srm_eldritchtier5mchest" },
+      { "item" : "srm_eldritchtier5mpants" },
+      { "item" : "srm_eldritchtier5mpantsalt" },
+      { "item" : "srm_eldritchtier6mhead" },
+      { "item" : "srm_eldritchtier6mchest" },
+      { "item" : "srm_eldritchtier6mpants" },
+      { "item" : "srm_eldritchtier6mpantsalt" },
+
+      { "item" : "srm_eldritchtier5shead" },
+      { "item" : "srm_eldritchtier5schest" },
+      { "item" : "srm_eldritchtier5spants" },
+      { "item" : "srm_eldritchtier5spantsalt" },
+      { "item" : "srm_eldritchtier6shead" },
+      { "item" : "srm_eldritchtier6schest" },
+      { "item" : "srm_eldritchtier6spants" },
+      { "item" : "srm_eldritchtier6spantsalt" },
+
       { "item" : "aegisaltpistol" },
       { "item" : "aegisaltbow" },
       { "item" : "feroziumwand" },

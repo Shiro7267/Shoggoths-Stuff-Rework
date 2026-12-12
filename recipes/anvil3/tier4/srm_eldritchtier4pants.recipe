@@ -1,0 +1,9 @@
+{
+  "input" : [
+    { "item" : "durasteelbar", "count" : 4 },
+    { "item" : "toxicwaste", "count" : 10 }
+  ],
+  "duration" : 5,
+  "output" : { "item" : "srm_eldritchtier4pants", "count" : 1 },
+  "groups" : [ "craftinganvil3", "armours", "all" ]
+}

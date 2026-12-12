@@ -1,0 +1,9 @@
+{
+  "input" : [
+    { "item" : "solariumstar", "count" : 20 },
+    { "item" : "srm_eldritchtier5schest", "count" : 1 }
+  ],
+  "duration" : 5,
+  "output" : { "item" : "srm_eldritchtier6schest", "count" : 1 },
+  "groups" : [ "craftingseparator", "armours", "all" ]
+}

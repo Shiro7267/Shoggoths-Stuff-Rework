@@ -5,20 +5,20 @@
   "race" : "shoggoth",
   "category" : "crafting",
   
-  "description" : "A scriptorium for etching runes and imbuing them with power.",
+  "description" : "A table for granting incredible power to flesh.",
   "shortdescription" : "Biosynthesis Table",
 
   "price" : 500,
   "printable" : false,
   
   
-  "apexDescription" : "Science has come so far, what use is there for alchemy?",
-  "avianDescription" : "I don't recognize any of these glyphs. They're different from the ones the Stargazers use.",
-  "floranDescription" : "Floran doesn't underssstand weird shapesss.",
-  "glitchDescription" : "Unnerved. This strange altar seems to be used for some sort of bizarre form of alchemy.",
-  "humanDescription" : "Huh? Alchemy? Do people actually believe in that stuff?",
-  "hylotlDescription" : "This seems to be a station dedicated to etching runes of some sort... ",
-  "novakidDescription" : "These here symbols ain't like the ones we Novakids have on our faces. ",
+  "apexDescription" : "This table must be used for experiments of some kind.",
+  "avianDescription" : "I don't know what this table is used for, but I don't like looking at it.",
+  "floranDescription" : "Floran likess moving thing on plate!",
+  "glitchDescription" : "Disturbed. The contents of this table are concerning, to say the least.",
+  "humanDescription" : "That stain is just barbecue sauce, right?",
+  "hylotlDescription" : "How abominable... The mass on that plate is pulsating...",
+  "novakidDescription" : "I get a mighty bad feelin' about this table here... ",
   
   "inventoryIcon" : "srm_biosynthesistableicon.png",
  
@@ -27,8 +27,8 @@
     "config" : "/interface/windowconfig/srm_runescribescriptorium.config",
     "paneLayoutOverride" : {
       "windowtitle" : {
-        "title" : "Rune-Scribe Scriptorium",
-        "subtitle" : "Runestones",
+        "title" : "Biosynthesis Table",
+        "subtitle" : "Granting Power to Flesh",
         "icon" : {
           "file" : "/interface/crafting/srm_alchemyicon.png"
         }
